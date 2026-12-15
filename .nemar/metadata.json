@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Levin, April Robyn": {},
+    "Gabard-Durnam, Laurel Joy": {},
+    "Mendez Leal, Adriana Sofia": {},
+    "O'Leary, Heather Marie": {},
+    "Wilkinson, Carol Lee": {},
+    "Tager-Flusberg, Helen": {},
+    "Nelson, Charles Alexander": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.998965",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001206",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001206",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Infant Sibling Project: Sample Files",
+  "license": "cc-by-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "2.71 GB (208 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A BIDS-formatted sample of resting-state EEG recordings from the Infant Sibling Project, comprising 8 participants and roughly 0.95 hours of data. The files were converted from the original Zenodo release and are shared as open-access sample data for neurophysiology research on infants.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "resting state"
+    },
+    {
+      "term": "infant"
+    },
+    {
+      "term": "Siblings",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D035781"
+    },
+    {
+      "term": "autism spectrum disorder"
+    }
+  ],
+  "source_hash": "ad19bc8f7bb1c7b2aa488a557d6916f1a41250c2fe4e80ee02a5318b93f74bc5"
+}
