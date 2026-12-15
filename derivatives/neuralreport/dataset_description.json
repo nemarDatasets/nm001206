@@ -1,0 +1,11 @@
+{
+  "Name": "Infant Sibling Project: Sample Files - NeuralReport",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "stg-w6-s17",
+      "Version": "1.0.0"
+    }
+  ]
+}

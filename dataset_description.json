@@ -1,0 +1,30 @@
+{
+  "Name": "Infant Sibling Project: Sample Files",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "cc-by-4.0",
+  "Authors": [
+    "Levin, April Robyn",
+    "Gabard-Durnam, Laurel Joy",
+    "Mendez Leal, Adriana Sofia",
+    "O'Leary, Heather Marie",
+    "Wilkinson, Carol Lee",
+    "Tager-Flusberg, Helen",
+    "Nelson, Charles Alexander"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.998965"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.998965",
+      "URL": "https://doi.org/10.5281/zenodo.998965",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release.",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+  ]
+}
