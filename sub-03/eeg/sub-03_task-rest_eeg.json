@@ -1,15 +1,18 @@
 {
   "TaskName": "rest",
-  "Manufacturer": "n/a",
+  "Manufacturer": "Electrical Geodesics, Inc.",
   "SamplingFrequency": 250.0,
-  "PowerLineFrequency": 50,
+  "PowerLineFrequency": 60,
   "SoftwareFilters": "n/a",
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
+  "EEGReference": "E129 (vertex reference; zero-valued reference channel)",
   "EEGChannelCount": 129,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
   "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "TriggerChannelCount": 0,
+  "ManufacturersModelName": "HydroCel Geodesic Sensor Net (128-channel)",
+  "RecordingDuration": 558.0,
+  "TaskDescription": "Continuous baseline EEG recorded while an infant sat in a caregiver's lap watching a research assistant blow bubbles or show toys for several minutes (labeled task-rest as a BIDS baseline placeholder; young children could not follow explicit resting instructions, and no discrete event markers are included)."
 }

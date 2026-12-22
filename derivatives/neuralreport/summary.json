@@ -1,8 +1,19 @@
 {
+  "dataset_id": "nm001206",
   "dataset_title": "Infant Sibling Project: Sample Files",
-  "recording_hours": 0.9505555555555556,
-  "n_subjects": 8,
   "modality": "eeg",
   "source_id": "10.5281/zenodo.998965",
-  "task": "rest"
+  "task": "rest",
+  "n_subjects": 8,
+  "n_recordings": 8,
+  "recording_hours": 0.9506,
+  "sampling_frequencies_hz": [
+    250.0
+  ],
+  "channel_counts": [
+    129
+  ],
+  "qc_passed": true,
+  "corrupt_recordings": 0,
+  "all_nan_recordings": 0
 }

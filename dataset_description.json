@@ -2,7 +2,7 @@
   "Name": "Infant Sibling Project: Sample Files",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
-  "License": "cc-by-4.0",
+  "License": "CC-BY-4.0",
   "Authors": [
     "Levin, April Robyn",
     "Gabard-Durnam, Laurel Joy",
@@ -22,9 +22,9 @@
       "Version": "1"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release.",
-  "Version": "1.0.0",
+  "HowToAcknowledge": "Please cite Zenodo dataset doi:10.5281/zenodo.998965 (Levin et al., Infant Sibling Project: Sample Files) and the associated Infant Sibling Project studies (Levin et al., 2017, J. Neurodev. Disord. 9:1-13; Seery et al., 2014, J. Neurodev. Disord. 6:43).",
+  "Version": "1.0.1",
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "The Infant Sibling Project was carried out in accordance with the recommendations of the Institutional Review Board at Boston University and Boston Children's Hospital (#X06-08-0374), with written informed consent from all caregivers prior to their child's participation in the study. (Source: https://doi.org/10.5281/zenodo.998965)"
   ]
 }

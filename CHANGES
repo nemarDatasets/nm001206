@@ -1,2 +1,7 @@
-1.0.0 2026-12-15
-  - Initial BIDS conversion from 10.5281/zenodo.998965.
+1.0.1	2026-12-22
+	- Documented Boston University and Boston Children's Hospital IRB approval (#X06-08-0374) and caregiver informed consent from Zenodo 998965 in EthicsApprovals and README.md; added official CC-BY-4.0 LICENSE file and normalized License to CC-BY-4.0.
+	- Expanded README.md with exact participant (8), recording (8), channel (129), sampling rate (250 Hz), and duration (3422.0 s / 0.9506 h) summaries, scope explaining omitted Zenodo files, task-rest baseline placeholder note, and Directory layout.
+	- Updated EEG sidecars with EGI HydroCel 128-channel hardware metadata, 60 Hz power-line frequency, vertex reference (E129), RecordingDuration, and TaskDescription; cleaned derivatives/neuralreport metadata and summary.
+
+1.0.0	2026-12-15
+	- Initial BIDS conversion from 10.5281/zenodo.998965.
