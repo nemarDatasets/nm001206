@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Infant Sibling Project: Sample Files",
+  "description": "EEG recordings from the Infant Sibling Project, a prospective longitudinal study of infants at high versus low familial risk for autism spectrum disorder during the first 3 years of life. This BIDS subset contains 8 continuous baseline EEG recordings (129-channel EGI HydroCel net, 250 Hz) from children watching bubbles or toys in a caregiver's lap. The files were originally released as example data for the BEAPP and HAPPE automated EEG processing pipelines.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Levin, April Robyn": {},
     "Gabard-Durnam, Laurel Joy": {},
@@ -10,6 +14,31 @@
     "Tager-Flusberg, Helen": {},
     "Nelson, Charles Alexander": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Autism Spectrum Disorder",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
+    },
+    {
+      "term": "infant sibling"
+    },
+    {
+      "term": "high familial risk"
+    },
+    {
+      "term": "infant development"
+    },
+    {
+      "term": "baseline EEG"
+    },
+    {
+      "term": "EEG preprocessing pipeline"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.998965",
@@ -27,14 +56,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Infant Sibling Project: Sample Files",
-  "license": "cc-by-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.71 GB (208 files)"
   ],
@@ -47,25 +73,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A BIDS-formatted sample of resting-state EEG recordings from the Infant Sibling Project, comprising 8 participants and roughly 0.95 hours of data. The files were converted from the original Zenodo release and are shared as open-access sample data for neurophysiology research on infants.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "infant"
-    },
-    {
-      "term": "Siblings",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D035781"
-    },
-    {
-      "term": "autism spectrum disorder"
-    }
-  ],
-  "source_hash": "ad19bc8f7bb1c7b2aa488a557d6916f1a41250c2fe4e80ee02a5318b93f74bc5"
+  "methods_description": "Baseline EEG was recorded with a 128-channel EGI HydroCel Geodesic Sensor Net plus vertex reference at 250 Hz while a young child sat on a caregiver's lap watching a research assistant blow bubbles or show toys for several minutes. Recordings are continuous and contain no discrete events. They were converted to BrainVision format for BIDS.",
+  "source_hash": "6f0fcfd273f4ef47746899316e039790541d3a187dcac1ef7894506be28ae84f"
 }
