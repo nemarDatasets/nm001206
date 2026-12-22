@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Infant Sibling Project: Sample Files",
-  "description": "EEG recordings from the Infant Sibling Project, a prospective longitudinal study of infants at high versus low familial risk for autism spectrum disorder during the first 3 years of life. This BIDS subset contains 8 continuous baseline EEG recordings (129-channel EGI HydroCel net, 250 Hz) from children watching bubbles or toys in a caregiver's lap. The files were originally released as example data for the BEAPP and HAPPE automated EEG processing pipelines.",
+  "description": "This dataset contains continuous baseline EEG recordings from 8 infants in the Infant Sibling Project, a prospective longitudinal study of infants at high versus low familial risk for autism spectrum disorder. Recordings were made with a 129-channel EGI HydroCel Geodesic Sensor Net at 250 Hz while the child sat on a caregiver's lap. The files were released as example data for the BEAPP and HAPPE automated EEG processing pipelines and converted here to BIDS.",
+  "methods_description": "Baseline EEG was recorded with an EGI 128-channel HydroCel Geodesic Sensor Net plus a vertex reference (E129) at 250 Hz. Young children sat in a caregiver's lap while a research assistant blew bubbles or showed toys for several minutes. Data are stored as continuous BrainVision files with no discrete events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,18 +20,15 @@
       "term": "EEG"
     },
     {
+      "term": "infant"
+    },
+    {
       "term": "Autism Spectrum Disorder",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
     },
     {
-      "term": "infant sibling"
-    },
-    {
-      "term": "high familial risk"
-    },
-    {
-      "term": "infant development"
+      "term": "familial risk"
     },
     {
       "term": "baseline EEG"
@@ -62,7 +60,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.71 GB (208 files)"
+    "421 MB (9 files)"
   ],
   "formats": [
     ".eeg",
@@ -71,8 +69,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "methods_description": "Baseline EEG was recorded with a 128-channel EGI HydroCel Geodesic Sensor Net plus vertex reference at 250 Hz while a young child sat on a caregiver's lap watching a research assistant blow bubbles or show toys for several minutes. Recordings are continuous and contain no discrete events. They were converted to BrainVision format for BIDS.",
-  "source_hash": "6f0fcfd273f4ef47746899316e039790541d3a187dcac1ef7894506be28ae84f"
+  "source_hash": "7742ae90c139d2a10897bd3d44f3a65b7dd60b429b30f9190c9852ead8f76de2"
 }
