@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001206-blue)](https://doi.org/10.82901/nemar.nm001206)
+
 # Infant Sibling Project: Sample Files
 
 BIDS raw EEG subset converted from Zenodo record `10.5281/zenodo.998965` (https://doi.org/10.5281/zenodo.998965, version 1). License: `CC-BY-4.0` (official license text in `LICENSE`).
